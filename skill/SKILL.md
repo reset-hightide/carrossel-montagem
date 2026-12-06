@@ -12,6 +12,10 @@ panorâmicos de referência. Nunca deixar uma imagem cortada na borda
 sem a continuação no slide vizinho. Além dos quadrados, entregar um **design único** no Canva com a tira inteira
 (páginas largas de até 7560 x 1350). Ferramenta: `scripts/panorama.py`.
 
+**SEMPRE neste modelo:** todo carrossel é uma tira panorâmica com as páginas UNIDAS (imagens, painéis e fundos
+atravessam a divisa entre slides) + o design único com a tira inteira. Não existe a opção "slides soltos"; o
+questionário não pergunta isso.
+
 A **gramática visual** (montagem/colagem) vem da referência de estilo;
 **fontes, logos e cores vêm SEMPRE da marca do cliente**. Nada de dado inventado: todo número tem fonte e data.
 
@@ -68,6 +72,13 @@ fontes, paleta, logos, tom, regras, contatos de aprovação, histórico de posts
    análise de ofertas com contas, fotos certas do modelo certo, roteiro, capas, legenda, revisão de linguagem no ChatGPT.
 2. **Revisor ex-Meta** (antes do design): `references/meta-boas-praticas.md` + `references/instagram-playbook.md` (algoritmo, formatos C1–C4, legenda, hashtags BR, humanizador pt-BR). Capa ≤ 8 palavras, slide 2 como 2ª capa,
    gatilhos de envio/salvamento, CTA único, ≤ 5 hashtags, alt text, marcação de produto/collab.
+2b. **APROVAÇÃO DO TEXTO PELO USUÁRIO (obrigatório)**: depois do ChatGPT e do revisor Meta e ANTES do
+   designer transformar em imagem, mande o texto inteiro no canal de aviso (ex.: WhatsApp "Lembrete") nesta estrutura:
+   `*SLIDE 1*` / Chamada: … / Título: … / Texto: … / Selo: … — slide por slide; depois `*CAPAS (opções)*` com
+   "Capa N: chamada / título" e por fim `*LEGENDA*` (gerar em `copy/textos_para_revisao.txt` a partir de roteiro.json +
+   capas.json + legenda). O usuário lapida o texto e devolve; só então o designer monta os slides com o texto DELE
+   (cópia literal, só quebra de linha). Escrita simples e clara, cada dica dizendo exatamente o que fazer; nada de
+   "pergunta curta? resposta curta." (cara de IA).
 3. **Designer**: `references/prompt-agente-designer.md`. Gera `design/spec_carrossel.json` e `spec_capas.json`
    para `scripts/build_pptx.py`, revisa com `scripts/preview.py`. **Spec panorâmico**: o designer escreve
    `design/pano_carrossel.json` (tira de n x 1080) e gera `spec_carrossel.json` com `panorama.py fatiar` e
@@ -132,7 +143,19 @@ CÓPIA dos assets, out/ com pptx, previews e o feedback). No Canva, manter "V1 a
 - Não citar IA/Claude nos materiais do cliente.
 - Mensagens para terceiros (cliente, WhatsApp) só com pedido explícito do usuário.
 
+## 6b. Pasta do post na nuvem (obrigatória, TODO post)
+Cada post ganha uma pasta própria na nuvem da agência (ex.: `onedrive:<Agência>/Posts/<AAAA-MM-DD> <Marca> - <Campanha>/`,
+data de início do post). Ela precisa ter tudo para relembrar e corrigir depois, sem depender da memória do Claude:
+- `LEIA-ME.md`: cliente, datas, status, o que é o post, onde está cada coisa (texto aprovado, legenda, geradores,
+  specs, PPTX), versões e como retomar uma correção.
+- `LINKS-CANVA.txt`: link `https://www.canva.com/design/<ID>/edit` de cada design (design único, carrossel, capas,
+  stories), da versão atual e das anteriores, marcando qual é a atual e quais DESCARTAR.
+- A pasta inteira do projeto (`BRIEFING.md`, `ETAPAS.log`, `copy/`, `design/`, `out/`, `fotos/`, `brand/`, `site/`, `versao-*`)
+  + `_perfil-marca.md` (cópia do perfil da marca).
+Envio: `rclone copy ~/Posts/<projeto> "<pasta acima>" --exclude "__pycache__/**"`. Crie a pasta assim que o post
+começar (junto com o BRIEFING) e sincronize de novo a cada entrega ou correção, atualizando o LEIA-ME e o LINKS-CANVA.txt.
+
 ## 7. Entrega e melhoria contínua
-Resumo final: links do Canva (FINAL, Design único e V1), pasta local, legenda pronta, pendências para o cliente real.
+Resumo final: links do Canva (FINAL, Design único e V1), pasta local e pasta na nuvem (seção 6b), legenda pronta, pendências para o cliente real.
 Acrescente em `references/licoes.md` o que deu certo/errado (com data) e atualize o perfil da marca.
 Pergunte uma nota de 0 a 10 e o que faltou para 10.
