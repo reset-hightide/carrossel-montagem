@@ -109,6 +109,10 @@ if __name__ == '__main__':
     if a.cmd == 'fatiar': chunk = 1
     else:
         per = max(1, a.max // W); pages = math.ceil(n / per); chunk = math.ceil(n / pages)
+        # páginas iguais: se a divisão sobra (ex.: 9 = 5 + 4 deixa faixa vazia na última), usa o maior divisor de n que cabe
+        if n % chunk:
+            div = max(d for d in range(1, per + 1) if n % d == 0)
+            if div > 1: chunk = div
     if a.cmd == 'unico' and not P.get('escala') and chunk * W > 5376:
         P['escala'] = math.floor(5376 / (chunk * W) * 20) / 20  # múltiplo de 0,05
     spec = cortar(P, chunk)
