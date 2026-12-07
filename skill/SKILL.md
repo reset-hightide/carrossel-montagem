@@ -138,6 +138,18 @@ Conferir número a número depois. Nunca usar IA para inventar o produto: modelo
 Antes de cada rodada de feedback, congelar em `<projeto>/versao-N-<descricao>/` (copy/, design/ com geradores, specs e
 CÓPIA dos assets, out/ com pptx, previews e o feedback). No Canva, manter "V1 antes do cliente" e "FINAL".
 
+## Capa e leitura
+- A FOTO é a protagonista: ocupa a capa quase inteira (full-bleed), com o produto/café em destaque, nítido e grande.
+  Nada de foto pequena num quadro com painel de texto embaixo.
+- Só título na capa: curto (≤ 8 palavras), GRANDE (título ≥ 84 px; chamada/kicker ≥ 30 px), legível na miniatura do
+  feed. Sem parágrafo de apoio na capa (o texto de apoio vai para a legenda ou para o slide 2).
+- Texto sobre área calma da foto, com degradê escurecendo só essa região. Alto contraste (branco/creme sobre escuro).
+- Tamanho mínimo em slides internos: corpo 26 px, rótulos 22 px; nada abaixo disso.
+- Degradê sempre SUAVE: curva smoothstep + leve ruído, gerado no TAMANHO EXATO em que é usado (o Canva recorta imagens
+  fora da proporção, não estica) e nunca quantizar PNG com alfa suave (faixas visíveis).
+- SEM numeração de slide ("1/9", "2/9"...): o Instagram já mostra a posição. Não colocar em nenhum slide.
+- Quando o cliente pedir para "mostrar o que é" um objeto, usar FOTO real (com crédito se não for oficial), não ilustração.
+
 ## Crédito de fotos
 Preferir sempre foto OFICIAL da marca. Quando entrar no post uma foto que NÃO é oficial (repost de cliente, foto
 com crédito de fotógrafo na legenda original, foto amadora mas bonita, foto de cliente no banco da marca), dar o
