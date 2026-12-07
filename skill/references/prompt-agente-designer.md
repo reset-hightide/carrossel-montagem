@@ -31,7 +31,7 @@ Ferramentas: ~/.venvs/post/bin/python (python-pptx, Pillow, rembg, scipy). Scrip
    {PASTA}/design/spec_capas.json (10 capas, 1 por página) segue sendo por página (capa não é panorâmica).
    Regras:
    - Gramática da referência (estilo-referencia.md), fontes/cores/logo do CLIENTE. Título pesado condensado em caixa alta com bloco de destaque
-     (rect atrás da linha), kicker espaçado, texto de apoio curto. Logo pequeno em todo slide + indicador "1/10".
+     (rect atrás da linha), kicker espaçado, texto de apoio curto. Logo pequeno em todo slide. SEM indicador de página ("1/10"): o Instagram já mostra.
    - Cada slide um tipo de visual diferente do anterior; nada de fundo repetido em sequência.
    - Preços: "de R$ X por R$ Y" + "-Z%" como etiqueta; data da coleta nas notes de cada slide com preço.
    - Margens seguras 64px; nenhum texto menor que 26px; contraste alto.

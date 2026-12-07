@@ -56,3 +56,9 @@
   panorâmico (scripts/panorama.py), com pontes entre slides, e um "design único" extra no Canva com a tira inteira.
 - pptx aceita no máximo 56 pol (5376 px a 96 dpi) de lado: o design único sai em escala reduzida e é redimensionado
   no Canva. Primeira vez em projeto real: conferir como o Canva importou o tamanho e registrar aqui.
+
+## Capa e acabamento
+- Capa com foto pequena + painel de texto e parágrafo de apoio foi reprovada (letras pequenas, foto sem destaque). As capas de café com mais engajamento têm foto full-bleed, título curto e grande, sem parágrafo.
+- Numeração "1/9" nos slides: eliminada (o Instagram já mostra).
+- Degradê com faixas: vinha da quantização para 256 cores e do Canva recortando imagens fora da proporção. Gerar o degradê no tamanho exato do uso, com smoothstep + ruído, sem quantizar.
+- Quando o cliente pede para mostrar um acessório, usar foto real (Pexels/Unsplash com crédito na legenda se não houver foto oficial), não ilustração.
