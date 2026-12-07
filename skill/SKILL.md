@@ -113,7 +113,7 @@ Conferir número a número depois. Nunca usar IA para inventar o produto: modelo
 
 ## 5. Build e Canva
 - Design único (tira inteira): `panorama.py unico pano.json spec_unico.json` → build → optimize → import como os outros.
-  Páginas de até 7 slides (limite do Canva 8000 px), divididas por igual. O pptx tem limite de 56 pol (5376 px), então
+  Páginas de até 7 slides (limite do Canva 8000 px), divididas por igual (o script usa um divisor do nº de slides: 9 slides = 3 páginas de 3, sem faixa vazia). O pptx tem limite de 56 pol (5376 px), então
   o script reduz a escala e imprime o tamanho cheio: depois do import, conferir o tamanho da página e, se precisar,
   redimensionar no Canva (resize-design) para o tamanho cheio. Nome: "<Marca> <Campanha> - FINAL - Design único".
 - `scripts/build_pptx.py spec.json out.pptx` → `scripts/optimize_pptx.py out.pptx "<nome> (canva).pptx" --max 1600` (< 10 MB).
@@ -137,6 +137,12 @@ Conferir número a número depois. Nunca usar IA para inventar o produto: modelo
 ## Versões (obrigatório)
 Antes de cada rodada de feedback, congelar em `<projeto>/versao-N-<descricao>/` (copy/, design/ com geradores, specs e
 CÓPIA dos assets, out/ com pptx, previews e o feedback). No Canva, manter "V1 antes do cliente" e "FINAL".
+
+## Crédito de fotos
+Preferir sempre foto OFICIAL da marca. Quando entrar no post uma foto que NÃO é oficial (repost de cliente, foto
+com crédito de fotógrafo na legenda original, foto amadora mas bonita, foto de cliente no banco da marca), dar o
+crédito na LEGENDA do post, sem precisar ser preciso foto a foto. Ex.: "Foto da capa: @autor (via @marca). Algumas
+fotos de ambiente: Nome do Fotógrafo." Registrar a origem em `fotos/<pasta>/CREDITO.txt` e no LEIA-ME do post.
 
 ## Regras fixas
 - Sem "ARRASTA →"/"deslize" na capa e no slide 2.
