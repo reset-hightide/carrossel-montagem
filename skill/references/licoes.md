@@ -62,3 +62,4 @@
 - Numeração "1/9" nos slides: eliminada (o Instagram já mostra).
 - Degradê com faixas: vinha da quantização para 256 cores e do Canva recortando imagens fora da proporção. Gerar o degradê no tamanho exato do uso, com smoothstep + ruído, sem quantizar.
 - Quando o cliente pede para mostrar um acessório, usar foto real (Pexels/Unsplash com crédito na legenda se não houver foto oficial), não ilustração.
+- (09/12/2026) Legenda de ~1.850 caracteres com 9 URLs encurtadas foi reprovada ("não cabe no Instagram"). Refeita com ~1.000: 1 linha por dica, sem URL, "link da bio e stories". Links só nos stories.
