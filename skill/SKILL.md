@@ -107,6 +107,7 @@ Conferir número a número depois. Nunca usar IA para inventar o produto: modelo
       imagem cortada na borda sem continuação, nenhum texto cruzando divisa; corte não passa por rosto/logo/preço.
 - [ ] Fontes/cores/logo da marca; gramática da referência.
 - [ ] Último slide = resumo + CTA; legenda com pergunta, "salva e manda" e fontes.
+- [ ] Legenda de 600 a 1.100 caracteres (contar), sem URL nenhuma (não é clicável): links nos stories/bio. Ver playbook seção 4.
 - [ ] Texto natural e enxuto (≤ ~30 palavras por slide interno). Sem "ARRASTA" na capa/slide 2.
 - [ ] Sombras suaves (`scripts/colagem.py checar design/assets` sem "CORTE SECO") e sublinhados/blocos como destaque agrupado de 1 linha (`"sub"`/`"bloco"` no spec), conferidos no Canva.
 - [ ] Pré-entrega do `references/instagram-playbook.md` (seção 9) e humanizador pt-BR (seção 6).
