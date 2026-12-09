@@ -72,6 +72,12 @@ Fórmulas de legenda (escolher pelo objetivo):
 
 **Gancho:** primeira linha entrega tensão/benefício sozinha; não é título seco.
 **Corpo:** 1 ideia; frases curtas com respiro; ≤ 2.200 caracteres; cumpre o que o gancho prometeu.
+**Tamanho (regra do usuário, 09/12/2026):** alvo de 600 a 1.100 caracteres; 2.200 é o teto do Instagram, não a meta.
+Se passar de 1.200, cortar. A legenda resume o carrossel em 1 linha por dica, sem repetir o texto dos slides.
+**Links:** link na legenda NÃO é clicável no Instagram. Nunca listar URLs na legenda (nem encurtadas, nem
+"[LINK QUANDO...]"). Os links vão para os stories (figurinha de link), para o link da bio ou para o direct;
+a legenda só aponta: "os modelos estão no link da bio e nos stories". Produtos: marcar no post (tag de produto).
+**Créditos e fontes:** 1 linha cada, no fim, antes das hashtags. Conferir a contagem com `len()` antes de entregar.
 **CTA:** um só, com motivo ("salva pra lembrar na feira", "manda pra quem acha que é tudo igual"). Nunca "o que vocês acham?".
 **Hashtags:** ver seção 5. **Emojis:** 0 a 3, com intenção, só se a marca usa.
 **Fontes:** no fim da legenda, quando houver dado.
